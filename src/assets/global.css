@@ -20,7 +20,7 @@ body {
     background-color: var(--color-bg);
     color: var(--color-text);
     font-family: var(--font-mono);
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.5;
     font-weight: 400;
 }
@@ -51,7 +51,7 @@ body {
 /* ---------- type ---------- */
 
 .title {
-    font-size: 15px;
+    font-size: 16px;
     font-weight: 500;
     line-height: 1.4;
     margin-bottom: 1rem;
@@ -59,7 +59,7 @@ body {
 
 .heading {
     font-weight: 500;
-    font-size: 13px;
+    font-size: 14px;
     margin-bottom: 0.5rem;
 }
 
@@ -77,7 +77,7 @@ strong,
 }
 
 .small {
-    font-size: 11px;
+    font-size: 12px;
 }
 
 hr,
@@ -115,21 +115,21 @@ hr,
 /* label / content rows: a quiet two-column rhythm */
 .section {
     display: grid;
-    grid-template-columns: 6.5rem 1fr;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
     gap: 0.5rem 1.5rem;
     padding: 1.5rem 0;
     border-top: 1px solid var(--color-border);
 }
 
 .section > .label {
-    font-size: 11px;
+    font-size: 12px;
     color: var(--color-text-muted);
     padding-top: 0.15rem;
 }
 
 @media (max-width: 640px) {
     .section {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 }
 
@@ -192,7 +192,7 @@ hr,
     display: flex;
     flex-wrap: wrap;
     gap: 0.35rem 0.6rem;
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .slash-list > * + *::before {
@@ -224,12 +224,12 @@ hr,
 
 .row > .row-meta {
     flex-shrink: 0;
-    font-size: 11px;
+    font-size: 12px;
     color: var(--color-text-muted);
 }
 
 .tags {
-    font-size: 11px;
+    font-size: 12px;
     color: var(--color-text-muted);
 }
 
@@ -255,14 +255,14 @@ div.prose {
     h2,
     h3,
     h4 {
-        font-size: 13px;
+        font-size: 14px;
         font-weight: 500;
         line-height: 1.5;
         margin-top: 2rem;
     }
 
     h1 {
-        font-size: 15px;
+        font-size: 16px;
     }
 
     blockquote {
@@ -296,7 +296,7 @@ div.prose {
         padding: 0.9rem 1rem;
         overflow-x: auto;
         border: 1px solid var(--color-border);
-        font-size: 12px;
+        font-size: 13px;
         line-height: 1.6;
     }
 
@@ -312,7 +312,7 @@ div.prose {
 
     table {
         width: 100%;
-        font-size: 12px;
+        font-size: 13px;
     }
 
     th,
