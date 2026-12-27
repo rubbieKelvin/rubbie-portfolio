@@ -2,7 +2,6 @@
 import "@/assets/global.css";
 import AppHeader from "@/components/AppHeader.astro";
 import AppFooter from "@/components/AppFooter.astro";
-import GoogleAnalytics from "@/components/GoogleAnalytics.astro";
 
 type Props = {
   title?: string;
@@ -130,6 +129,5 @@ const imageUrl = image ? image : `${siteUrl}/rto.png`;
       </main>
       <AppFooter />
     </div>
-    <GoogleAnalytics />
   </body>
 </html>
