@@ -10,3 +10,5 @@ metadata:
 **Why:** the user tried a vending machine, boombox, 3D ring, danfo bus and server rack as home pages, then said they prefer how minimal this page is and want no 3D.
 
 **How to apply:** improve this page in place. No 3D, no big objects on the home page. Keep the about text on two lines on desktop. The experiments live on `vending-machine-home`, `danfo-home` and `server-rack-home`.
+
+**Removed Dec 28 2026:** the "now" (last listened) row. Last.fm made its read API Pro-only in December 2026 (error 33), and the user chose no replacement.

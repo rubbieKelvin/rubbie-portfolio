@@ -1,6 +1,5 @@
 ---
 import Layout from "@/layouts/Layout.astro";
-import NowPlaying from "@/components/NowPlaying.astro";
 import { getCollection } from "astro:content";
 import { getTalks } from "@/lib/talks";
 import introData from "@/data/intro.json";
@@ -61,8 +60,6 @@ const built = ["f69", "bmo", "native-doctor", "courier", "opennotes"].map((slug)
             <p>away from the keyboard, it's music or taking photos.</p>
         </div>
     </section>
-
-    <NowPlaying />
 
     <section class="section">
         <h2 class="label">before</h2>
